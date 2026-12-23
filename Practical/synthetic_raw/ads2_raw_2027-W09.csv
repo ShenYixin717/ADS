@@ -1,0 +1,5 @@
+"record_id","study_id","patient_name","phone","hospital_no","timepoint","assessment_date","pain_nrs","gender","province","age","analgesic_use","complication","site","assessor","notes"
+"R0042","S002","Patient 02","13802822220 ","H10002","3-week","2027-03-05","2","女","Anhui",64,"Yes","Major","Site A","Doctor",""
+"R0050","S010","Patient 10","13802742426 ","H10010","3-week","2027-03-03","3","male","Jiangsu",70,"No","None","Site B","Nurse 1",""
+"R0065","S025","Patient 25","13803777211 ","H10025","3-week","2027-03-06","2","Female","Jiangsu",73,"Yes","None","Site B","Nurse 2",""
+"R0078","S038","Patient 38","13803678687 ","H10038","3-week","2027-03-06","1","女","Zhejiang",66,"No","None","Site B","Doctor",""

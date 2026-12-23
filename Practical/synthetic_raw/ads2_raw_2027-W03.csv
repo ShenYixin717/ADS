@@ -1,0 +1,4 @@
+"record_id","study_id","patient_name","phone","hospital_no","timepoint","assessment_date","pain_nrs","gender","province","age","analgesic_use","complication","site","assessor","notes"
+"R0003","S003","Patient 03","13800109994 ","H10003","baseline","2027-01-23","","male","Anhui",74,"No","None","Site B","Nurse 1",""
+"R0008","S008","Patient 08","13808654569 ","H10008","Baseline","2027-01-21","unknown","Female","Fujian",65,"Yes","None","Site B","Nurse 2",""
+"R0031","S031","Patient 31","13808580316 ","H10031","baseline","2027-01-22","6","男","Zheijang",75,"Yes","None","Site B","Doctor",""

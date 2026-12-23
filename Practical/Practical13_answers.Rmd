@@ -1,0 +1,626 @@
+---
+title: "Practical 13 — Planning a data analysis pipeline"
+subtitle: "Answers, synthetic dataset, and analysis plan"
+author: "Your Name (Student ID)"
+date: "2026-12-10"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+  word_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# 1. Summary
+
+The study asks whether a new hip-replacement procedure reduces post-operative pain. Patients are assessed on the day after surgery (baseline) and again at a 3-week check-up, using the 0–10 NRS-11 pain scale. Data arrive as roughly 50 weekly CSV files over one year.
+
+My plan is to:
+
+1. Build a **synthetic, deliberately messy** version of the data to test the pipeline.
+2. Clarify the study design and data dictionary with Dr. Hu **before** real data collection.
+3. Run a reproducible pipeline: secure ingestion → cleaning → de-identification → linkage → derivation → quality control → description/visualisation → paired analysis → sensitivity analysis → reporting.
+4. Report the pre–post change honestly. Because there is **no control group and no pre-operative baseline**, the study cannot prove that the new procedure *causes* better recovery; it can only describe the post-operative pain trajectory.
+
+---
+
+# 2. Task 1 — Create a synthetic dataset
+
+## 2.1 What the synthetic data must contain
+
+Each row is **one pain assessment**, not one patient. A patient contributes a baseline row and (usually) a 3-week row, and these two rows may arrive in different weekly files.
+
+| Column | Type | Meaning | Analyst needs it? |
+|---|---|---|---|
+| `record_id` | text | Unique row ID | Yes (audit) |
+| `study_id` | text | Pseudonymous patient ID | **Yes — key linking variable** |
+| `patient_name` | text | Patient name | No — identifier |
+| `phone` | text | Phone number | No — identifier |
+| `hospital_no` | text | Hospital record number | No — identifier; keep in key file |
+| `timepoint` | text | `baseline` or `3-week` | Yes |
+| `assessment_date` | date | Date of assessment | Yes (derive days) |
+| `pain_nrs` | integer 0–10 | NRS-11 pain score | **Yes — outcome** |
+| `gender` | text | Patient gender | Yes (covariate) |
+| `province` | text | Home province | Maybe — quasi-identifier, consider aggregating |
+| `age` | integer | Age in years | Yes (covariate) — **request from Dr. Hu** |
+| `analgesic_use` | text | Pain medication use | Yes (confounder) — **request** |
+| `complication` | text | Post-op complication | Yes (covariate) — **request** |
+| `site` | text | Hospital / site | Yes (clustering) — **request** |
+| `assessor` | text | Person recording NRS | Maybe (measurement quality) |
+| `notes` | text | Free text | Review only; may contain identifiers |
+
+The fields marked **request** are not in Dr. Hu's current list but are important; see Section 3.2.
+
+## 2.2 Assumptions used to simulate the data
+
+These are assumptions for testing the pipeline, **not** facts about the real study:
+
+- 40 patients enrolled over 6 weeks, so assessments fall into about 10 weekly files.
+- Baseline NRS ≈ Normal(6, 1), truncated to 0–10.
+- 3-week NRS ≈ Normal(2.5, 1.2), correlated with baseline, truncated to 0–10.
+- 60% female; ages ≈ Normal(68, 9); five provinces.
+- Follow-up nominally 21 days after surgery, with a −3 to +7 day window.
+- 3 patients have no follow-up row (loss to follow-up).
+
+## 2.3 Generation code
+
+The code below uses only base R. Run the chunk with the working directory set to this folder (for example, open the `.Rmd` in RStudio and knit it there). It writes messy weekly CSVs into `synthetic_raw/`, plus a separate identifier key and a clean file for checking.
+
+```{r generate-synthetic, eval=TRUE}
+set.seed(20261210)
+
+# ---- 1. Patient-level table -------------------------------------------------
+n_pat <- 40
+
+patients <- data.frame(
+  study_id    = sprintf("S%03d", 1:n_pat),
+  patient_name = sprintf("Patient %02d", 1:n_pat),
+  phone       = sprintf("138%08d", as.integer(sample(1e7, n_pat))),
+  hospital_no = sprintf("H%05d", 10001:(10000 + n_pat)),
+  gender_true = sample(c("Female", "Male"), n_pat, replace = TRUE,
+                       prob = c(0.6, 0.4)),
+  province_true = sample(c("Zhejiang", "Jiangsu", "Anhui", "Shanghai", "Fujian"),
+                         n_pat, replace = TRUE),
+  age = round(rnorm(n_pat, mean = 68, sd = 9)),
+  stringsAsFactors = FALSE
+)
+
+# Enrolment over six weeks
+patients$surgery_date <- as.Date("2027-01-04") +
+  sample(0:(6 * 7 - 1), n_pat, replace = TRUE)
+
+# Follow-up nominally 21 days later, with real-life window variation
+patients$followup_date <- patients$surgery_date + 21 +
+  sample(-3:7, n_pat, replace = TRUE)
+
+# One follow-up date entered wrongly (before baseline), to test date checks
+patients$followup_date[7] <- patients$surgery_date[7] - 2
+
+# ---- 2. Pain outcomes -------------------------------------------------------
+# Patient-level random effect, so the two measurements are correlated
+b0 <- rnorm(n_pat, 0, 0.8)
+
+baseline <- round(pmin(10, pmax(0, rnorm(n_pat, 6 + b0, 1))))
+followup <- round(pmin(10, pmax(0,
+  rnorm(n_pat, 2.5 + 0.35 * (baseline - 6) + 0.3 * b0, 1.2)
+)))
+
+# ---- 3. Long format: one row per assessment --------------------------------
+id_cols <- c("study_id", "patient_name", "phone", "hospital_no",
+             "gender_true", "province_true", "age", "surgery_date")
+
+long <- rbind(
+  data.frame(patients[, id_cols],
+             timepoint = "baseline",
+             assessment_date = patients$surgery_date + 1,  # post-op day 1
+             pain_nrs = baseline,
+             stringsAsFactors = FALSE),
+  data.frame(patients[, id_cols],
+             timepoint = "3-week",
+             assessment_date = patients$followup_date,
+             pain_nrs = followup,
+             stringsAsFactors = FALSE)
+)
+
+long$days_since_surgery <- as.integer(long$assessment_date - long$surgery_date)
+
+# Additional clinically relevant fields we would request from Dr. Hu
+long$analgesic_use <- sample(c("Yes", "No"), nrow(long), replace = TRUE,
+                             prob = c(0.55, 0.45))
+long$complication <- sample(c("None", "Minor", "Major"), nrow(long),
+                            replace = TRUE, prob = c(0.80, 0.15, 0.05))
+long$site <- sample(c("Site A", "Site B"), nrow(long), replace = TRUE)
+long$assessor <- sample(c("Nurse 1", "Nurse 2", "Doctor"), nrow(long),
+                        replace = TRUE)
+long$notes <- ""
+
+# ---- 4. Deliberately introduce realistic data-quality problems --------------
+long$gender_raw   <- long$gender_true
+long$province_raw <- long$province_true
+long$pain_raw     <- as.character(long$pain_nrs)
+long$date_raw     <- format(long$assessment_date, "%Y-%m-%d")
+long$tp_raw       <- long$timepoint
+
+# Inconsistent time-point labels
+long$tp_raw[sample(which(long$tp_raw == "3-week"), 4)] <-
+  c("3 week", "follow-up", "3week ", "3 weeks")
+long$tp_raw[sample(which(long$tp_raw == "baseline"), 3)] <-
+  c("Baseline", "baseline ", "pre-op?")
+
+# Inconsistent gender coding
+fem <- long$gender_true == "Female"
+long$gender_raw[fem]  <- sample(c("F", "Female", "female", "女"), sum(fem), replace = TRUE)
+long$gender_raw[!fem] <- sample(c("M", "Male", "male", "男"), sum(!fem), replace = TRUE)
+
+# Province typos / trailing spaces
+long$province_raw[sample(nrow(long), 2)] <- c("Zheijang", "Jiangsu ")
+
+# Missing and impossible pain values
+long$pain_raw[c(3, 17, 44)] <- ""
+long$pain_raw[c(8, 29)]     <- "unknown"
+long$pain_raw[12]           <- "11"   # out of range
+long$pain_raw[35]           <- "-1"   # out of range
+long$pain_raw[21]           <- paste0(" ", long$pain_raw[21], " ")
+
+# Mixed date formats
+long$date_raw[c(4, 16, 33)] <-
+  format(long$assessment_date[c(4, 16, 33)], "%d/%m/%Y")
+
+# A double-entered row (same content, different record_id)
+long <- rbind(long, long[5, ])
+
+# A patient re-entered once more with a second baseline row
+reentry <- long[long$study_id == "S030" & long$timepoint == "baseline", ]
+long <- rbind(long, reentry)
+
+long$record_id <- sprintf("R%04d", seq_len(nrow(long)))
+
+# Name typo and missing/space-padded phone numbers
+long$patient_name[long$study_id == "S004"] <- "Pateint 04"
+long$phone[long$study_id == "S009"] <- ""
+long$phone <- paste0(long$phone, " ")
+
+# Loss to follow-up for three patients
+long <- long[!(long$study_id %in% c("S015", "S022", "S031") &
+               long$timepoint == "3-week"), ]
+
+# ---- 5. Build the raw weekly files -----------------------------------------
+raw <- long[, c("record_id", "study_id", "patient_name", "phone",
+                "hospital_no", "tp_raw", "date_raw", "pain_raw",
+                "gender_raw", "province_raw", "age", "analgesic_use",
+                "complication", "site", "assessor", "notes")]
+
+names(raw) <- c("record_id", "study_id", "patient_name", "phone",
+                "hospital_no", "timepoint", "assessment_date", "pain_nrs",
+                "gender", "province", "age", "analgesic_use",
+                "complication", "site", "assessor", "notes")
+
+raw$batch_date <- as.Date(long$assessment_date)
+raw$file_week  <- format(raw$batch_date, "%Y-W%W")
+
+dir.create("synthetic_raw", showWarnings = FALSE)
+
+for (w in unique(raw$file_week)) {
+  out <- raw[raw$file_week == w,
+             setdiff(names(raw), c("batch_date", "file_week"))]
+  write.csv(out,
+            file.path("synthetic_raw", paste0("ads2_raw_", w, ".csv")),
+            row.names = FALSE, na = "")
+}
+
+# Identifier key: held by the data custodian, NOT sent to the analyst
+write.csv(patients[, c("study_id", "patient_name", "phone", "hospital_no")],
+          "synthetic_key.csv", row.names = FALSE)
+
+# Clean data for comparison (what the pipeline should eventually produce).
+# The three patients lost to follow-up keep a row with a missing 3-week value.
+fu_clean <- followup
+fu_clean[patients$study_id %in% c("S015", "S022", "S031")] <- NA
+
+clean <- data.frame(
+  study_id  = rep(patients$study_id, 2),
+  timepoint = rep(c("baseline", "3-week"), each = n_pat),
+  pain_nrs  = c(baseline, fu_clean)
+)
+write.csv(clean, "synthetic_clean_for_checking.csv", row.names = FALSE)
+
+cat("Weekly files written:", length(unique(raw$file_week)), "\n")
+cat("Rows in messy raw data:", nrow(raw), "\n")
+cat("Rows in clean data:", nrow(clean), "\n")
+```
+
+## 2.4 Data-quality problems deliberately injected
+
+The raw files are designed to break naive code:
+
+1. Blank pain values and the word `"unknown"`.
+2. Out-of-range values (`11`, `-1`).
+3. Leading/trailing spaces in numbers and labels.
+4. Mixed date formats (`2027-01-15` and `15/01/2027`).
+5. Inconsistent time-point labels (`3 week`, `follow-up`, `3week`, `pre-op?`).
+6. Mixed gender coding (`F`, `Female`, `female`, `女`, ...).
+7. Province typos and trailing spaces.
+8. A double-entered row.
+9. A patient with two baseline records (re-enrolment / duplicate entry).
+10. A patient name typo, a missing phone number, and padded phone numbers.
+11. A follow-up date recorded **before** the baseline date.
+12. Three patients with no 3-week row (loss to follow-up).
+13. Baseline and follow-up assessments split across different weekly files.
+14. Direct identifiers present in the analysis files.
+
+A good pipeline should detect or resolve every one of these, and log what it did.
+
+---
+
+# 3. Task 2 — Is the information sufficient?
+
+## 3.1 Short answer
+
+**Not quite.** There is enough to build a *plausible test* dataset, but not enough to build a *defensible* analysis dataset. Several design and data-dictionary details must be confirmed with Dr. Hu first.
+
+## 3.2 Questions I would ask Dr. Hu
+
+### Design and outcome
+
+1. **No control group?** Does every patient receive the new procedure? If so, the study can only describe pre–post change, not attribute it to the new procedure. Is there a standard-care or historical comparison group?
+2. **What exactly is "baseline"?** The brief says both "the day after surgery" and "immediately post-op". Which is it? Same day as surgery, or post-op day 1? At what time of day?
+3. **How is pain measured?** At rest, on movement, or average over the last 24 hours? Worst or current pain? Same question wording every time?
+4. **Follow-up window:** Is "3 weeks" 21 ± 3 days, ± 7 days, or the nearest clinic visit? What happens to visits outside the window?
+5. **Primary endpoint:** Is the primary outcome pain at 3 weeks, or the change from baseline? Is there any longer follow-up?
+6. **Eligibility and sampling:** Consecutive patients? Inclusion/exclusion criteria? Could one patient have two operations (both hips, revision)? Are any patients re-enrolled?
+
+### Identifiers and linkage
+
+7. **Is there a stable, unique study ID or hospital number** written on every form? Names are not unique and can be misspelled; phone numbers can be shared or changed. Without a stable key we cannot reliably pair baseline and follow-up.
+8. **Who holds the identifier key?** Can the analyst receive only pseudonymous IDs?
+
+### Data capture
+
+9. **What is the exact file schema?** One row per assessment or one row per patient? Column names, types, units, date format, encoding (UTF-8?), language of free text?
+10. **What are the missing-data conventions?** Blank, `NA`, `999`, `-1`, `"unknown"`, `"not done"`? Who enters the data, and is there double entry or verification?
+11. **How are the weekly files named and versioned?** Can a file be re-sent or corrected? How will we know which version is final?
+12. **What data-quality problems are already known?** Any mid-study changes in assessors, forms, or pain scale?
+
+### Covariates and ethics
+
+13. **Which confounders are recorded?** Age, BMI, comorbidities, pre-operative pain, baseline function, analgesia/opioid dose, anaesthesia, complications, physiotherapy, surgeon, site.
+14. **Ethics and data sharing:** ethics approval, patient consent, permitted use, de-identification standard, approved transfer method, retention period.
+15. **Expected sample size:** roughly how many patients across the 50 files? Is 3 weeks the only follow-up?
+
+Until these are answered, any assumption should be written down and tested in a sensitivity analysis.
+
+---
+
+# 4. Task 3 — Planned data-analysis pipeline
+
+```text
+[0] Governance                 ethics, consent, data-sharing agreement, secure transfer
+        |
+[1] Data dictionary           agree columns, allowed values, missing codes, file naming
+        |
+[2] Ingestion                 list files -> read all CSVs -> add source_file -> bind rows
+        |
+[3] Validation                schema, types, ranges, duplicate IDs, date order
+        |
+[4] Cleaning                  trim, standardise labels, parse dates, map codes
+        |
+[5] De-identification         drop name/phone/hospital_no; keep study_id; key held elsewhere
+        |
+[6] Linkage & reshaping       one row per patient-timepoint; baseline <-> 3-week
+        |
+[7] Derivation               days since surgery, change score, responder status
+        |
+[8] Quality control          missingness, duplicates, impossible values, lost to follow-up
+        |
+[9] Description              tables, missingness plot, trajectory plots
+        |
+[10] Primary analysis        paired comparison of 3-week vs baseline
+        |
+[11] Sensitivity analysis    alternative tests, imputation, window/outlier exclusions
+        |
+[12] Reporting & archive     R Markdown, code, logs, session info, raw data untouched
+```
+
+## 4.1 Stage details
+
+**0. Governance.** Confirm ethics approval and consent. Use an institutional encrypted drive or secure file-transfer service — not email or personal chat apps. Sign a short data-sharing agreement covering purpose, retention, and re-identification.
+
+**1. Data dictionary.** Freeze column names, types, allowed values, and missing codes *before* data collection. A one-page codebook prevents most cleaning work later.
+
+**2. Ingestion.** Read every CSV with an explicit schema. Add `source_file` and `ingest_time` for provenance. Never edit raw files; write cleaned data to a new directory.
+
+**3. Validation.** Check: expected columns present; one row per record; `study_id` non-missing; `pain_nrs` integer 0–10; `timepoint` in the allowed set; assessment date parses; follow-up date ≥ baseline date. Log every failure with the file and row.
+
+**4. Cleaning.** Trim whitespace; map label variants to canonical values; parse mixed date formats; convert pain scores to numeric; map gender variants; correct province spelling. Every automated correction must be recorded in a **query log**. Values that cannot be resolved are sent back to Dr. Hu — never guessed.
+
+**5. De-identification.** Remove `patient_name`, `phone`, `hospital_no`, and any free text containing identifiers. Keep only `study_id`. The key (`study_id` ↔ identifiers) stays with Dr. Hu / the hospital data custodian. Replace exact dates with days since surgery where possible; consider age bands and aggregated provinces.
+
+**6. Linkage and reshaping.** Match baseline to follow-up by `study_id` and `timepoint`. Check that each patient has at most one valid row per time point. Keep the long format for plotting; create a wide format (`baseline`, `followup`, `change`) for paired tests.
+
+**7. Derivation.** `days_since_surgery`; `change = followup − baseline` (negative = improvement); `responder = change ≤ −2` (a commonly used 2-point minimum clinically important difference; confirm the appropriate threshold for acute post-op pain); severity categories (0 none, 1–3 mild, 4–6 moderate, 7–10 severe).
+
+**8. Quality control.** Quantify missingness by variable, time point, site, and file. List duplicate records and decide, with a documented rule, which to keep. Flag implausible dates and scores. Compare included vs excluded patients (age, sex, baseline pain) to assess whether loss to follow-up is informative.
+
+**9. Description.** Report N, median (IQR) or mean (SD) for baseline and follow-up pain, the change score, and the number lost to follow-up. Plot individual trajectories and the distribution of change.
+
+**10. Primary analysis.** Paired comparison of 3-week vs baseline NRS. Pre-specify one primary test. Because NRS is ordinal and bounded, the Wilcoxon signed-rank test is a defensible primary choice; a paired t-test is acceptable if the change scores are approximately normal. Report effect size and 95% CI, not only a p-value.
+
+**11. Sensitivity analysis.** Repeat with the paired t-test / Wilcoxon as appropriate; exclude visits outside the protocol window; exclude the patient with the impossible date; compare complete-case with multiple imputation; check the influence of outliers.
+
+**12. Reporting and archive.** One R Markdown file that reads raw data and produces every table and figure. Version-control the code. Record `sessionInfo()`. Archive raw data unchanged, the cleaning log, the final analysis dataset, and the output.
+
+---
+
+# 5. Task 4 — Answers to the specific questions
+
+## 5.1 How will I handle data in several spreadsheets?
+
+- Treat each weekly CSV as a **batch of assessments**, not as a patient cohort. A patient's baseline may be in week 3 and their follow-up in week 6.
+- Read all files programmatically (`list.files()` + `read_csv()`), add a `source_file` column, and bind the rows.
+- Validate that every file has the same schema. If a column is missing or renamed, harmonise it explicitly and log the change.
+- De-duplicate on `study_id` + `timepoint` + `assessment_date` (or `record_id`), keeping the verified record.
+- Keep a file-level manifest: file name, rows read, rows rejected, reason.
+- Never overwrite raw files. The pipeline should be re-runnable from raw data to final report.
+
+## 5.2 How can I protect privacy while matching a patient across time points?
+
+Use a **pseudonymous study ID**, not names or phone numbers:
+
+1. At enrolment, the hospital assigns a study ID and writes it on every form/record.
+2. The key mapping study ID to name, phone, and hospital number is stored separately by Dr. Hu / the hospital data custodian.
+3. The analyst receives only the study ID plus clinical variables.
+4. Baseline and follow-up are matched on `study_id`. Check that each patient has one baseline and at most one follow-up; resolve duplicates against source records.
+5. Do not use names (misspellings, duplicates) or phone numbers (shared, changed) as keys.
+
+Additional protections:
+
+- Remove direct identifiers before transfer.
+- Treat province + gender + age + exact dates as **quasi-identifiers**; aggregate provinces, use age bands, and replace exact dates with days since surgery.
+- Suppress small cells in reporting (e.g. provinces with < 5 patients).
+- Transfer via an encrypted institutional channel under a data-sharing agreement.
+- Report only aggregate results; no patient-level listing that could identify someone.
+
+## 5.3 How will I deal with ambiguous or missing data?
+
+**Ambiguous data:**
+
+- Maintain an explicit mapping table for label variants (e.g. `"3 week"`, `"follow-up"` → `"3-week"`; `"F"`, `"female"`, `"女"` → `"Female"`).
+- Parse dates with multiple known formats and flag anything unparseable.
+- Range-check pain scores (integer 0–10). Out-of-range values are **queried**, not silently corrected.
+- Duplicate rows are flagged and removed under a documented rule, with an audit trail.
+- Free-text notes are reviewed for identifiers and for information that belongs in a structured field.
+
+**Missing data:**
+
+- Distinguish: not collected, not applicable, lost to follow-up, and data-entry error.
+- Quantify missingness by variable, time point, site, and file. Report it in the results.
+- For the primary paired analysis, use complete cases (patients with both baseline and follow-up) and report how many were excluded.
+- Compare included vs excluded patients to assess whether missingness is informative.
+- As a sensitivity analysis, use multiple imputation under a missing-at-random assumption, or worst-case/best-case bounds if missingness may be related to pain (e.g. patients in more pain do not return).
+- Never impute the primary outcome silently, and never fabricate a follow-up value.
+
+## 5.4 Which information does the analyst need, and what should be hidden?
+
+**Needed by the analyst:**
+
+- `study_id` (pseudonymous)
+- `timepoint`
+- assessment date or, better, days since surgery
+- pain NRS
+- age (or age band), gender
+- province (aggregated, if needed)
+- analgesic use, complications
+- site / surgeon (coded)
+- follow-up status
+
+**Hidden from the analyst:**
+
+- name, phone number, hospital record number
+- address, national ID, exact date of birth
+- free-text notes that may contain identifiers
+- the identifier key
+
+**Who holds what:** Dr. Hu or the hospital data custodian holds the key and can re-identify if clinically necessary. The analyst holds only the pseudonymised analysis dataset. The ethics committee / data protection officer oversees the arrangement.
+
+## 5.5 What would be a good way of visualising the data?
+
+- **Spaghetti plot**: one line per patient from baseline to 3 weeks, with the median/mean trajectory overlaid. Shows individual variability, not just group averages.
+- **Paired boxplot or violin plot with points**: baseline vs 3-week, with lines joining each patient's two points.
+- **Histogram / density of change scores**: shows whether most patients improve and whether the distribution is skewed.
+- **Waterfall plot**: patients sorted by change, to show the range from large improvement to worsening.
+- **Stacked bar chart of severity categories** (none / mild / moderate / severe) at each time point.
+- **Scatter plot of baseline vs follow-up** with the line of identity, to show regression to the mean and outliers.
+- **Missingness plot**: which variables and time points are missing, by site/file.
+
+Avoid bar charts of means with error bars for paired data: they hide the individual trajectories that matter here.
+
+## 5.6 What kind of data analysis will I likely use?
+
+**Primary analysis:** within-patient change in NRS from baseline to 3 weeks.
+
+- If change scores are approximately normal: **paired t-test**, reporting mean change, 95% CI, and Cohen's $d_z$.
+- Because NRS is ordinal and bounded, a **Wilcoxon signed-rank test** is a defensible primary or sensitivity analysis, reporting median change and a Hodges–Lehmann estimate/95% CI.
+- Report the proportion of patients with a ≥ 2-point improvement (MCID), and optionally ≥ 30% or ≥ 50% reduction.
+- Report both statistical and clinical significance.
+
+**Secondary/exploratory analyses:**
+
+- Linear regression or ANCOVA of 3-week pain on baseline pain plus age, sex, analgesic use, and complications. Report as exploratory, not causal.
+- If there are multiple follow-up times or clustering by site/surgeon: a **linear mixed-effects model** with a random intercept for patient (and site).
+- Sensitivity analyses: alternative test, exclusion of out-of-window visits, multiple imputation, influence of outliers.
+
+**Important limitation:** with no control group and no pre-operative baseline, this is a **single-arm pre–post study**. The observed improvement includes natural post-operative recovery, regression to the mean, and placebo/expectation effects. It cannot establish that the new procedure is better than standard care. The analysis should be framed as descriptive/pilot, and any causal claim avoided.
+
+## 5.7 What other problems do I notice?
+
+1. **No control group / no pre-op baseline.** The biggest design limitation; see above.
+2. **Baseline timing is ambiguous** ("day after surgery" vs "immediately post-op").
+3. **NRS is ordinal and bounded.** Ceiling/floor effects are possible; treating it as continuous is common but should be justified, with a non-parametric sensitivity analysis.
+4. **Loss to follow-up may be informative.** Patients with worse pain may be less likely to attend the 3-week visit, biasing the results towards improvement.
+5. **Clustering.** Patients treated by different surgeons/sites may have correlated outcomes; ignore this at the analysis stage only if there is no site effect, and check.
+6. **Non-independence of operations.** One patient with two operated hips contributes two correlated observations; the analysis unit should be the patient or a mixed model should be used.
+7. **Confounding by analgesia and complications.** Pain medication and post-op complications affect pain and may differ between patients.
+8. **Follow-up window variability.** Visits at 14 vs 28 days are not the same "3-week" outcome; record days since surgery and test sensitivity to the window.
+9. **Data-entry errors and inconsistent coding** (dates, labels, units, language).
+10. **Re-identification risk** from province + gender + age + dates, especially for small provinces.
+11. **Multiple comparisons / selective reporting.** Pre-specify the primary outcome and report all pre-specified analyses.
+12. **Small sample / imprecision.** With ~40 patients, only moderate-to-large effects will be estimated precisely; report confidence intervals.
+13. **File versioning.** Corrected files may be re-sent; without a manifest, the analyst may mix versions.
+14. **Ethics and data governance** (consent, transfer, retention) must be in place before any data are shared.
+
+---
+
+# 6. Reproducibility
+
+The analysis should be one R Markdown document plus:
+
+- `synthetic_raw/` — messy weekly CSVs (never edited)
+- `synthetic_key.csv` — identifier key, held by the data custodian
+- a cleaning log / query log
+- the final de-identified analysis dataset
+- all figures and tables generated by code
+- `sessionInfo()` at the end of the report
+
+A suggested workflow is: raw data → ingest → validate → clean → de-identify → link → derive → analyse → render. Re-running the document should reproduce every number.
+
+---
+
+# Appendix A — Ingestion and cleaning skeleton
+
+This chunk is a template, not executed here. It assumes the synthetic CSVs from Section 2.
+
+This chunk is a base-R template. It is not executed here because it needs the CSVs from Section 2 to exist in the working directory. It deliberately shows how to handle each problem, rather than hiding the work inside a single function.
+
+```{r pipeline-skeleton, eval=FALSE}
+# ---- 1. Ingest every weekly file -------------------------------------------
+files <- list.files("synthetic_raw", pattern = "\\.csv$", full.names = TRUE)
+
+raw_list <- lapply(files, function(f) {
+  d <- read.csv(f, colClasses = "character", check.names = FALSE)
+  d$source_file <- basename(f)
+  d
+})
+raw <- do.call(rbind, raw_list)
+
+cat("Files read:", length(files), "\n")
+cat("Rows read :", nrow(raw), "\n")
+print(table(raw$source_file))
+
+# ---- 2. Standardise labels and types ---------------------------------------
+clean <- raw
+clean$timepoint  <- trimws(clean$timepoint)
+clean$gender     <- trimws(clean$gender)
+clean$province   <- trimws(clean$province)
+clean$pain_nrs   <- suppressWarnings(as.numeric(trimws(clean$pain_nrs)))
+
+# Two known date formats in this dataset
+parse_mixed_date <- function(x) {
+  x  <- trimws(x)
+  d1 <- as.Date(x, format = "%Y-%m-%d")
+  d2 <- as.Date(x, format = "%d/%m/%Y")
+  out <- d1
+  out[is.na(out)] <- d2[is.na(out)]
+  out
+}
+clean$assessment_date <- parse_mixed_date(clean$assessment_date)
+
+# Canonical time-point values
+tp <- tolower(clean$timepoint)
+clean$timepoint <- ifelse(tp %in% c("baseline", "pre-op?"), "baseline",
+                   ifelse(tp %in% c("3-week", "3 week", "3week", "3 weeks",
+                                    "follow-up"), "3-week", NA))
+
+# Canonical gender values
+g <- tolower(clean$gender)
+clean$gender <- ifelse(g %in% c("f", "female", "女"), "Female",
+                ifelse(g %in% c("m", "male", "男"), "Male", NA))
+
+# ---- 3. Validation flags (do not silently fix) -----------------------------
+clean$flag_pain_missing <- is.na(clean$pain_nrs)
+clean$flag_pain_range   <- !is.na(clean$pain_nrs) &
+  (clean$pain_nrs < 0 | clean$pain_nrs > 10)
+clean$flag_timepoint    <- is.na(clean$timepoint)
+clean$flag_date         <- is.na(clean$assessment_date)
+
+# Out-of-range scores are set to missing after being flagged
+clean$pain_nrs[clean$flag_pain_range] <- NA
+
+# Rows that need a query to Dr. Hu
+query <- clean[clean$flag_pain_missing | clean$flag_pain_range |
+               clean$flag_timepoint | clean$flag_date, ]
+# write.csv(query, "query_log.csv", row.names = FALSE)
+
+# ---- 4. De-identify --------------------------------------------------------
+analysis <- clean[, !(names(clean) %in% c("patient_name", "phone",
+                                          "hospital_no", "notes"))]
+
+# ---- 5. One row per patient and time point ---------------------------------
+# Sort so that the kept record is deterministic; inspect duplicates first.
+analysis <- analysis[order(analysis$study_id, analysis$timepoint,
+                           analysis$source_file), ]
+dups <- analysis[duplicated(analysis[, c("study_id", "timepoint")]), ]
+analysis <- analysis[!duplicated(analysis[, c("study_id", "timepoint")]), ]
+
+# Check date order: follow-up must not precede baseline
+bl <- analysis[analysis$timepoint == "baseline", c("study_id", "assessment_date")]
+fu <- analysis[analysis$timepoint == "3-week", c("study_id", "assessment_date")]
+names(bl)[2] <- "baseline_date"
+names(fu)[2] <- "followup_date"
+dates <- merge(bl, fu, by = "study_id", all = TRUE)
+dates$flag_date_order <- !is.na(dates$followup_date) &
+  dates$followup_date < dates$baseline_date
+
+# ---- 6. Wide format for the paired analysis --------------------------------
+bl_pain <- analysis[analysis$timepoint == "baseline", c("study_id", "pain_nrs")]
+fu_pain <- analysis[analysis$timepoint == "3-week", c("study_id", "pain_nrs")]
+names(bl_pain)[2] <- "pain_baseline"
+names(fu_pain)[2] <- "pain_followup"
+
+wide <- merge(bl_pain, fu_pain, by = "study_id", all = TRUE)
+wide$change <- wide$pain_followup - wide$pain_baseline
+
+# ---- 7. Primary analysis ---------------------------------------------------
+t.test(wide$pain_followup, wide$pain_baseline, paired = TRUE)
+wilcox.test(wide$pain_followup, wide$pain_baseline,
+            paired = TRUE, conf.int = TRUE)
+# Warnings about ties/zeroes are expected with a bounded integer scale.
+
+# Responder proportion (>= 2-point improvement)
+mean(wide$change <= -2, na.rm = TRUE)
+
+# ---- 8. Simple trajectory plot (base R) ------------------------------------
+long_plot <- analysis[analysis$timepoint %in% c("baseline", "3-week"), ]
+long_plot <- long_plot[!is.na(long_plot$pain_nrs), ]
+long_plot$timepoint <- factor(long_plot$timepoint,
+                              levels = c("baseline", "3-week"))
+
+plot(NA, xlim = c(1, 2), ylim = c(0, 10), xaxt = "n",
+     xlab = "", ylab = "NRS-11 pain score",
+     main = "Individual pain trajectories")
+axis(1, at = 1:2, labels = c("Baseline", "3 weeks"))
+
+for (id in unique(long_plot$study_id)) {
+  d <- long_plot[long_plot$study_id == id, ]
+  d <- d[order(d$timepoint), ]
+  if (nrow(d) == 2) {
+    lines(c(1, 2), d$pain_nrs, col = adjustcolor("grey40", alpha.f = 0.5))
+  }
+}
+
+med <- aggregate(pain_nrs ~ timepoint, data = long_plot, FUN = median)
+med <- med[order(med$timepoint), ]
+lines(1:2, med$pain_nrs, lwd = 2, col = "red")
+points(1:2, med$pain_nrs, pch = 19, col = "red")
+```
+
+# Appendix B — A compact "what I would do next"
+
+1. Send Dr. Hu the questions in Section 3.2, especially about the **identifier**, **baseline definition**, **control group**, and **data dictionary**.
+2. Agree a one-page codebook and file-naming convention before data collection.
+3. Use the synthetic CSVs in Section 2 to build and test the cleaning pipeline.
+4. Freeze the primary analysis plan before seeing real outcome data.
+5. De-identify before transfer; keep the key with Dr. Hu.
+6. Report the pre–post change descriptively, with a clear statement that causal inference is not possible without a comparison group.
