@@ -1,0 +1,843 @@
+[00:00:00.080 - 00:00:11.080] ...and now it's good night to get ready for the exam, for the quote in German one.
+[00:00:11.080 - 00:00:19.080] So this week we immediately dedicated to the preparation for the open book quote in German.
+[00:00:19.080 - 00:00:33.640] Let's discuss what we need to prepare, and on Thursday you will go like a high ball in the white cube
+[00:00:33.640 - 00:00:43.640] to arrive to the teaching laboratory, to the computer teaching laboratory in the building, the building 2D
+[00:00:43.640 - 00:00:54.640] and where you will be able to sit, where you will be able to try the computer classroom.
+[00:00:54.640 - 00:01:01.640] Try to answer one question and then we will discuss how you are supposed to answer this question
+[00:01:01.640 - 00:01:04.640] according to our experience.
+[00:01:04.640 - 00:01:07.640] Yes, today we will just make a brief discussion.
+[00:01:07.640 - 00:01:13.870] Everything is very simple and very straightforward.
+[00:01:13.870 - 00:01:15.870] You get three hours.
+[00:01:15.870 - 00:01:20.870] In these three hours you get three problems, three questions.
+[00:01:20.870 - 00:01:23.870] Each question has got 25 points.
+[00:01:23.870 - 00:01:30.870] The rest are 25 points you can get for the formative.
+[00:01:31.870 - 00:01:35.870] So absolutely nothing special, nothing difficult.
+[00:01:35.870 - 00:01:41.870] The Internet will be open for anything that is allowed in China.
+[00:01:41.870 - 00:01:49.870] So anything that is allowed beyond a great firewall is all yours.
+[00:01:49.870 - 00:01:58.870] However, you are not allowed to use your phones, external storage devices, external apps to the computer,
+[00:01:58.870 - 00:02:13.870] and you are not supposed to talk to each other, or in person, like using phones, messengers, social networks, or something like this.
+[00:02:13.870 - 00:02:19.460] What you are going to receive?
+[00:02:19.460 - 00:02:28.460] You are going to receive a computer with a Windows operating system.
+[00:02:28.460 - 00:02:35.460] So if you work on Mac or on Linux, try to work on Windows.
+[00:02:35.460 - 00:02:42.460] At least for the time when you need to survive the code challenge.
+[00:02:42.460 - 00:02:50.460] Then this computer will have two monitors which will greatly improve your working experience.
+[00:02:50.460 - 00:02:58.460] Then on this computer you will receive a password protect and see for a gift with the exam materials.
+[00:02:58.460 - 00:03:04.460] So it will be available somewhere like on the desktop.
+[00:03:04.460 - 00:03:14.830] So whenever you get to the computer classroom, the first thing you check is the presence of this, all of them are here.
+[00:03:14.830 - 00:03:19.830] Then the password will be revealed just before the beginning of the exam.
+[00:03:19.830 - 00:03:31.830] Inside the certificate you will get the actual materials and an R&D template that you are advised to use.
+[00:03:31.830 - 00:03:37.830] In this template you need to change the file name to your own number.
+[00:03:37.830 - 00:03:43.830] And you need to indicate your own number within the document.
+[00:03:43.830 - 00:03:47.830] So you need to write your own number twice.
+[00:03:47.830 - 00:03:59.830] It is done to ensure that you will be able to find out who submitted this one.
+[00:03:59.830 - 00:04:13.830] Because it was not absolutely uncommon for some people to submit their exam papers without writing who they actually are.
+[00:04:13.830 - 00:04:21.830] Which created a lot of problems for the heart disease.
+[00:04:21.830 - 00:04:26.830] Because we somehow need to regard to understand who actually submitted this one.
+[00:04:26.830 - 00:04:31.830] Please don't do this kind of thing. Don't create these problems.
+[00:04:31.830 - 00:04:37.830] What you need to submit? You need to submit a file in your answer.
+[00:04:37.830 - 00:04:40.830] And the complete certificate code.
+[00:04:40.830 - 00:04:55.830] Except everything that can de-anonymize you means you must not provide your name or anything that can uncover your identity in any possible way.
+[00:04:55.830 - 00:05:00.830] You must provide your own number. That's it. Don't do what it is.
+[00:05:03.210 - 00:05:06.210] What you need to provide is a PDF file.
+[00:05:06.210 - 00:05:13.120] That all means about the question.
+[00:05:13.120 - 00:05:22.120] You need to see if you are using R&D or R&D.
+[00:05:22.120 - 00:05:25.120] So you need to go and see the total time in the solution.
+[00:05:25.120 - 00:05:37.390] Only without the code.
+[00:05:37.390 - 00:05:39.390] Only with the F file.
+[00:05:39.390 - 00:05:43.600] Only with the F file.
+[00:05:43.600 - 00:05:48.480] The F file.
+[00:05:48.480 - 00:05:51.480] Code will be decided with the F file.
+[00:05:51.480 - 00:05:55.480] You create an R&D. You write your code.
+[00:05:55.480 - 00:06:00.480] You basically give your code. You press the key button in R&D.
+[00:06:00.480 - 00:06:06.480] It converts your PDF file into your R&D file to the PDF file.
+[00:06:06.480 - 00:06:13.480] In this video we will have your code and your results of this code.
+[00:06:13.480 - 00:06:18.480] And your interpretation of this analysis.
+[00:06:18.480 - 00:06:20.480] Please submit this.
+[00:06:20.480 - 00:06:28.480] No cheating. As I said, no talks to each other. No talk to other people.
+[00:06:28.480 - 00:06:30.480] People.
+[00:06:30.480 - 00:06:34.480] Using social networks, messengers, websites, anything.
+[00:06:34.480 - 00:06:42.480] The tasks are based on the course materials, lectures, practicals, problem sets.
+[00:06:43.480 - 00:06:48.480] Which means that problem sets are actually highly recommended to solve.
+[00:06:48.480 - 00:06:52.480] Practicals are highly recommended to solve too.
+[00:06:52.480 - 00:06:57.480] Lectures are highly recommended to check carefully.
+[00:06:57.480 - 00:07:02.480] Not to say that I push you to do this, it's up to you.
+[00:07:02.480 - 00:07:06.480] You are big fellas, already over 18 I guess.
+[00:07:06.480 - 00:07:14.480] So that's why it is up to you whether you read these materials, practicals, problem sets and lectures.
+[00:07:14.480 - 00:07:18.480] But it is highly recommended to review them.
+[00:07:18.480 - 00:07:23.480] And again, submit your PDF file.
+[00:07:23.480 - 00:07:29.480] But when you work with an R&D file, save this R&D file.
+[00:07:29.480 - 00:07:33.480] This R&D file will be in that R&D.
+[00:07:33.480 - 00:07:38.480] Save this R&D file somewhere on the computer.
+[00:07:38.480 - 00:07:44.480] Save it somewhere or make a local copy somewhere.
+[00:07:44.480 - 00:07:48.480] Where it is up to you, but it must be somewhere.
+[00:07:48.480 - 00:07:57.480] I have, from turn to turn, there is always a person, or even several persons,
+[00:07:57.480 - 00:08:03.480] who don't do this and went in the end of the exam.
+[00:08:03.480 - 00:08:13.480] They suddenly say, oh, teacher, I am going to save my file and take some kind of RStudio crash or something crash
+[00:08:13.480 - 00:08:17.480] and now I can't do anything.
+[00:08:17.480 - 00:08:20.480] So what should I do with this?
+[00:08:20.480 - 00:08:26.480] You said you kept the R&D file in the temporary file.
+[00:08:26.480 - 00:08:29.480] You didn't save it on the car drive.
+[00:08:29.480 - 00:08:34.480] Now it is something with no function.
+[00:08:34.480 - 00:08:38.480] Now there is a problem you have to cover your exam materials.
+[00:08:38.480 - 00:08:40.480] So what should I do?
+[00:08:40.480 - 00:08:47.430] So if you use either of that, and you know that you don't want this to happen with you.
+[00:08:47.430 - 00:08:49.430] Do you want this to happen with you?
+[00:08:49.430 - 00:08:53.430] Like fail lose your R&D file?
+[00:08:53.430 - 00:08:54.430] No.
+[00:08:54.430 - 00:09:01.430] Do you want to use R&D file by some mistake or some software crash?
+[00:09:01.430 - 00:09:03.430] Do you want to leave it?
+[00:09:03.430 - 00:09:04.430] No.
+[00:09:04.430 - 00:09:05.430] You don't.
+[00:09:05.430 - 00:09:06.430] You don't.
+[00:09:06.430 - 00:09:12.430] So please save your R&D file somewhere on your computer before it starts crashing.
+[00:09:12.430 - 00:09:14.430] Okay?
+[00:09:14.430 - 00:09:16.430] All right.
+[00:09:16.430 - 00:09:18.430] Working almost again.
+[00:09:18.430 - 00:09:21.430] You get RStudio and R.
+[00:09:21.430 - 00:09:26.430] I'm not sure whether it's going to be in the latest version,
+[00:09:26.430 - 00:09:31.430] but it is still quite usually absolutely fine
+[00:09:31.430 - 00:09:39.430] because the newest versions quite often may have problems with some features unavailable.
+[00:09:39.430 - 00:09:40.430] Right?
+[00:09:40.430 - 00:09:45.430] So if we use not the newest version but not the old one,
+[00:09:45.430 - 00:09:50.430] then it is a good tune and then you will have a chance that everything will work fine.
+[00:09:50.430 - 00:09:56.430] These are both of the basic packages that were slightly worse, armored down,
+[00:09:56.430 - 00:09:59.430] neater and dry attacks.
+[00:09:59.430 - 00:10:07.430] So it is perfectly enough to solve all of the questions.
+[00:10:07.430 - 00:10:11.430] If you feel uncomfortable with the basic packages,
+[00:10:11.430 - 00:10:14.430] you can install them definitely.
+[00:10:14.430 - 00:10:16.430] This one should be working.
+[00:10:16.430 - 00:10:28.430] If you try to tell something to squeeze it, then it is up to you.
+[00:10:28.430 - 00:10:32.430] If you have anything you would like to have as well,
+[00:10:32.430 - 00:10:35.430] before the exam, please.
+[00:10:35.430 - 00:10:41.430] The exam is scheduled for the details January and by the end of this week.
+[00:10:41.430 - 00:10:47.670] I'm going to show you how it works.
+[00:10:47.670 - 00:10:50.670] Well, before the new year,
+[00:10:50.670 - 00:10:55.670] you will definitely be able to ask me to install some additional packages
+[00:10:55.670 - 00:10:58.670] on all of the computers.
+[00:10:58.670 - 00:11:01.670] I think after the new year,
+[00:11:01.670 - 00:11:04.670] everyone is going to like,
+[00:11:04.670 - 00:11:08.670] there are very few chances that people that I will be able to install them.
+[00:11:08.670 - 00:11:10.670] And finally,
+[00:11:10.670 - 00:11:18.670] the computer has an engineer that will need to set up everything.
+[00:11:18.670 - 00:11:20.670] Well, it's like,
+[00:11:20.670 - 00:11:24.670] if we take time and I will need to rely on my plans and their plans,
+[00:11:24.670 - 00:11:30.670] which may not be practical anymore.
+[00:11:30.670 - 00:11:40.150] In any case, the basic packages that are installed are perfectly enough.
+[00:11:40.150 - 00:11:44.150] What is allowed is access.
+[00:11:44.150 - 00:11:47.150] The internet access, like you'll learn,
+[00:11:47.150 - 00:11:49.150] install external packages,
+[00:11:49.150 - 00:11:53.150] bring your friends that are hard-written with you.
+[00:11:53.150 - 00:11:56.150] What is not allowed, use your phone,
+[00:11:56.150 - 00:12:03.150] use your child's use forms,
+[00:12:03.150 - 00:12:09.150] and then it should be fine.
+[00:12:09.150 - 00:12:15.150] The media person uses external apps on the provided computer.
+[00:12:15.150 - 00:12:17.150] That's what I'm talking about.
+[00:12:17.150 - 00:12:20.430] Any questions?
+[00:12:23.790 - 00:12:28.790] But all the internet that is legally available to China is audience.
+[00:12:28.790 - 00:12:33.480] Mainland China.
+[00:12:33.480 - 00:12:38.710] Any questions?
+[00:12:38.710 - 00:12:46.780] I see no questions available, right?
+[00:12:46.780 - 00:12:54.240] And we'll know about the exam questions.
+[00:12:54.240 - 00:13:03.260] So what do we expect you to know and what do we expect you to be able to do?
+[00:13:03.260 - 00:13:10.230] We have spent a couple of weeks in this semester,
+[00:13:10.230 - 00:13:14.230] like several weeks, learning how to handle data,
+[00:13:14.230 - 00:13:16.230] how to perform data cleaning.
+[00:13:16.230 - 00:13:20.230] You definitely must be able to import data into R,
+[00:13:20.230 - 00:13:26.230] don't dare to come and say that read.csv doesn't work.
+[00:13:26.230 - 00:13:30.230] This question doesn't count.
+[00:13:30.230 - 00:13:34.230] For operation, I will try to answer that.
+[00:13:34.230 - 00:13:39.230] I see that you somehow write the code.
+[00:13:39.230 - 00:13:42.230] You don't put the correct syntax.
+[00:13:42.230 - 00:13:45.230] Well, that's not my problem.
+[00:13:45.230 - 00:13:49.640] But if the function doesn't work,
+[00:13:49.640 - 00:13:52.640] it works somehow because it doesn't work.
+[00:13:52.640 - 00:13:56.640] It doesn't work because you don't write the correct syntax.
+[00:13:56.640 - 00:13:59.640] Well, it is your problem, okay?
+[00:13:59.640 - 00:14:02.640] But I don't think it is going to happen.
+[00:14:02.640 - 00:14:04.640] What else?
+[00:14:04.640 - 00:14:07.640] You are able to perform data diagonals,
+[00:14:07.640 - 00:14:09.640] you're able to perform data cleaning
+[00:14:09.640 - 00:14:13.640] because you have spent several weeks on these two issues.
+[00:14:13.640 - 00:14:17.640] Then we were able to create illustrative plots
+[00:14:17.640 - 00:14:20.640] using basic graphics on ggplot2.
+[00:14:20.640 - 00:14:24.640] Either way comes exactly the same way.
+[00:14:24.640 - 00:14:30.640] Either approach will be marked in exactly the same way
+[00:14:30.640 - 00:14:33.640] based on that one.
+[00:14:33.640 - 00:14:39.780] You are familiar with the main canonical approaches
+[00:14:39.780 - 00:14:42.780] used during this semester.
+[00:14:42.780 - 00:14:46.780] What did we study this semester?
+[00:14:46.780 - 00:14:48.780] What did we study this semester?
+[00:14:48.780 - 00:14:51.780] What did we study this semester?
+[00:14:51.780 - 00:14:55.670] Okay.
+[00:14:55.670 - 00:14:59.670] P-test, except for P-test, what else did we learn?
+[00:14:59.670 - 00:15:20.980] You tell me what like, don't read from the,
+[00:15:20.980 - 00:15:23.980] don't read, just explain your own words.
+[00:15:23.980 - 00:15:26.980] What did you, what did you learn from the,
+[00:15:26.980 - 00:15:37.390] that's one of the basic things.
+[00:15:37.390 - 00:15:42.240] Okay, what else?
+[00:15:42.240 - 00:16:02.880] Okay, okay, we teach tests.
+[00:16:02.880 - 00:16:05.880] P-test, except for P-test.
+[00:16:05.880 - 00:16:14.950] P-test, except for P-test.
+[00:16:14.950 - 00:16:15.950] What else?
+[00:16:15.950 - 00:16:23.550] All power analysis is good.
+[00:16:23.550 - 00:16:25.930] What else?
+[00:16:25.930 - 00:16:27.930] What else did you learn during this semester?
+[00:16:27.930 - 00:16:29.930] What, what part of the P-test
+[00:16:29.930 - 00:16:31.930] did you learn during this semester?
+[00:16:31.930 - 00:16:39.000] Somehow you forgot, you forget to mention
+[00:16:39.000 - 00:16:42.000] one person, one week in the test,
+[00:16:42.000 - 00:16:44.000] which is a P-test, an hour,
+[00:16:44.000 - 00:16:47.000] or an hour, or a month, or a month, or a month,
+[00:16:47.000 - 00:16:49.000] a month, right?
+[00:16:49.000 - 00:16:52.000] Also in the very beginning of the course,
+[00:16:52.000 - 00:16:55.000] whether you remember it or not,
+[00:16:55.000 - 00:16:58.000] you have the basic statistical,
+[00:16:58.000 - 00:17:01.000] basic probability calculations, right?
+[00:17:01.000 - 00:17:03.310] Right?
+[00:17:03.310 - 00:17:08.820] Then maybe quite useful during that exam.
+[00:17:08.820 - 00:17:12.820] That's why you review from the very beginning,
+[00:17:12.820 - 00:17:15.820] and if there are basic probability laws,
+[00:17:15.820 - 00:17:18.820] like different probability distribution,
+[00:17:18.820 - 00:17:20.820] like binomial probability,
+[00:17:20.820 - 00:17:22.820] some other probabilities,
+[00:17:22.820 - 00:17:26.820] they will be very, very useful.
+[00:17:26.820 - 00:17:28.820] Are you ready?
+[00:17:28.820 - 00:17:31.820] Because we have learned that,
+[00:17:31.820 - 00:17:38.700] for sure we have learned the binomial probability, okay?
+[00:17:38.700 - 00:17:43.700] Certainly they want to be able to solve it.
+[00:17:43.700 - 00:17:47.700] Also there may be questions regarding higher than normal.
+[00:17:47.700 - 00:17:48.700] I think you're ready.
+[00:17:48.700 - 00:17:55.520] Also there may be questions about some other similar
+[00:17:55.520 - 00:18:04.700] probability distributions.
+[00:18:04.700 - 00:18:14.560] By the way, also you want to be able to perform
+[00:18:14.560 - 00:18:19.030] basic probability calculations.
+[00:18:19.030 - 00:18:23.030] Then, if you're also reasonably familiar with
+[00:18:23.030 - 00:18:26.030] the armored town, you understand how it works.
+[00:18:26.030 - 00:18:29.030] You can divide armored town documents,
+[00:18:29.030 - 00:18:33.030] and you can also write in a reasonable,
+[00:18:33.030 - 00:18:35.030] a reasonable level of theory.
+[00:18:35.030 - 00:18:42.970] Or at least you can understand what the reasonable level
+[00:18:42.970 - 00:18:45.970] of English is, okay?
+[00:18:45.970 - 00:18:53.310] So again, this is what we started.
+[00:18:53.310 - 00:18:56.310] Basics, the power of relativity, basics,
+[00:18:56.310 - 00:18:59.310] sampling, and what we discussed,
+[00:18:59.310 - 00:19:01.310] data feed, immunization,
+[00:19:01.310 - 00:19:04.310] the test of the 70s, armored town data,
+[00:19:04.310 - 00:19:07.310] and the pipeline, and power of evidence.
+[00:19:07.310 - 00:19:10.310] So you will understand, you have at least the basic idea
+[00:19:10.310 - 00:19:13.310] behind each of these questions.
+[00:19:13.310 - 00:19:18.840] If you don't come to the understanding,
+[00:19:18.840 - 00:19:21.840] if you feel that there are some gaps in these topics,
+[00:19:21.840 - 00:19:25.840] then there are a couple of things available.
+[00:19:25.840 - 00:19:28.840] We need to solve these problems.
+[00:19:28.840 - 00:19:31.840] There are rules, new rules, efforts,
+[00:19:31.840 - 00:19:33.840] large number of problems,
+[00:19:33.840 - 00:19:36.840] and of course there are teachers available
+[00:19:36.840 - 00:19:38.840] that you can ask them.
+[00:19:38.840 - 00:19:41.840] Maybe we will give you something valuable.
+[00:19:42.840 - 00:19:46.840] I think, okay, questions, suggestions.
+[00:19:46.840 - 00:20:08.910] Well, that's a neat question.
+[00:20:08.910 - 00:20:12.910] Before we discuss how to divide armored town documents,
+[00:20:12.910 - 00:20:15.910] here are things about making laws.
+[00:20:15.910 - 00:20:21.910] You can say, you can argue that making laws is what we call it,
+[00:20:21.910 - 00:20:24.910] is art, right?
+[00:20:24.910 - 00:20:26.910] Isn't art.
+[00:20:26.910 - 00:20:28.910] And they are very unique.
+[00:20:29.910 - 00:20:33.910] Let's consider a question that we obtained
+[00:20:33.910 - 00:20:40.910] that you tried to solve during the data visualization week.
+[00:20:40.910 - 00:20:45.910] But we used the diamond dataset, right?
+[00:20:45.910 - 00:20:49.910] Let's say we wanted to, again,
+[00:20:49.910 - 00:20:54.910] we wanted to analyze the distribution of diamonds,
+[00:20:54.910 - 00:20:58.910] the price of the diamond based on the chart for the floor
+[00:20:58.910 - 00:21:01.910] on the side of the diamond.
+[00:21:01.910 - 00:21:04.910] I have prepared a few of these laws,
+[00:21:04.910 - 00:21:06.910] but there are a few reasons of the two laws.
+[00:21:06.910 - 00:21:08.910] Would you be analyzed?
+[00:21:08.910 - 00:21:14.580] In your opinion, is there any law that these reasons
+[00:21:14.580 - 00:21:17.580] have answered the question that describes
+[00:21:17.580 - 00:21:20.580] the dependency and pricing of the diamonds
+[00:21:20.580 - 00:21:23.580] based on their size and the chart form?
+[00:21:23.580 - 00:21:25.580] Is there any law that is good?
+[00:21:25.580 - 00:21:35.000] What on earth is semi-decently good, right?
+[00:21:35.000 - 00:21:38.000] Semi-decently because they gave the price,
+[00:21:38.000 - 00:21:41.000] why is this law not good?
+[00:21:41.000 - 00:21:46.660] In your opinion.
+[00:21:46.660 - 00:22:01.050] The color choices are, let's say, not very good, right?
+[00:22:01.050 - 00:22:05.050] The colors here are definitely extremely unusual.
+[00:22:05.050 - 00:22:11.050] Seriously, can you see this bright blue color dots?
+[00:22:11.050 - 00:22:13.050] No, I can't see.
+[00:22:13.050 - 00:22:15.050] They are definitely available,
+[00:22:15.050 - 00:22:18.050] but they are definitely very difficult to find
+[00:22:18.050 - 00:22:22.050] anywhere on this, anywhere here.
+[00:22:22.050 - 00:22:28.050] What on the top left floor is just pointless, right?
+[00:22:28.050 - 00:22:30.050] So this is definitely a pointless quote
+[00:22:30.050 - 00:22:33.050] that doesn't answer any question.
+[00:22:33.050 - 00:22:37.050] The top right plot answers the, like,
+[00:22:37.050 - 00:22:41.050] describes the dependence of diamonds on their size
+[00:22:41.050 - 00:22:45.050] but doesn't answer anything about the cut quality, right?
+[00:22:45.050 - 00:22:49.050] So that's why this plot would be marked
+[00:22:49.050 - 00:22:53.050] with just, like, as little as possible.
+[00:22:53.050 - 00:22:56.050] The top right plot would be marked,
+[00:22:56.050 - 00:22:59.050] you know, it will get some support,
+[00:22:59.050 - 00:23:01.050] but not very high score.
+[00:23:01.050 - 00:23:04.050] The bottom left plot can get some score,
+[00:23:04.050 - 00:23:07.050] but no far-notified score.
+[00:23:07.050 - 00:23:12.050] The bottom right plot would also not get very high score
+[00:23:12.050 - 00:23:16.050] because both of this plot is not bad.
+[00:23:16.050 - 00:23:21.050] It is a, it is an aggressive, reasonably good format
+[00:23:21.050 - 00:23:27.950] of the plot, but it doesn't describe, like,
+[00:23:27.950 - 00:23:29.950] it answers the question.
+[00:23:29.950 - 00:23:34.950] It doesn't describe the dependence of the diamonds
+[00:23:34.950 - 00:23:37.950] based on the cut quality, but it doesn't,
+[00:23:37.950 - 00:23:41.950] it doesn't describe the dependence
+[00:23:41.950 - 00:23:46.950] of the price of the diamonds based on their size.
+[00:23:46.950 - 00:23:49.950] So this plot fails to answer the question
+[00:23:49.950 - 00:23:52.950] that we're asking, right?
+[00:23:52.950 - 00:23:55.950] At the same time, we argue that
+[00:23:55.950 - 00:23:58.950] these plots can't answer the question, right?
+[00:23:58.950 - 00:24:01.950] So you can see that it describes, like,
+[00:24:01.950 - 00:24:04.950] the plot on the left side describes the dependence
+[00:24:04.950 - 00:24:08.950] of the diamonds based on their cut quality.
+[00:24:08.950 - 00:24:13.950] And the same is true for the plot on the right side.
+[00:24:13.950 - 00:24:18.950] So you never really disagree about the format
+[00:24:18.950 - 00:24:22.950] that maybe the crowd choices are not the best.
+[00:24:22.950 - 00:24:27.950] Maybe it would make more sense to have somehow
+[00:24:27.950 - 00:24:30.950] to make the labels bigger,
+[00:24:30.950 - 00:24:33.950] but these are all in details, right?
+[00:24:33.950 - 00:24:36.950] These are important, but they are still details.
+[00:24:36.950 - 00:24:39.950] During the exam, we usually don't mark
+[00:24:39.950 - 00:24:45.970] where a goal for making, well,
+[00:24:45.970 - 00:24:49.970] if the plot is not polished.
+[00:24:49.970 - 00:24:53.970] But definitely, such labels are clear.
+[00:24:53.970 - 00:24:58.970] Well, these kinds of labels, they definitely
+[00:24:58.970 - 00:25:02.970] will reduce your marks.
+[00:25:02.970 - 00:25:06.970] So they may reduce the mark.
+[00:25:06.970 - 00:25:14.940] So as you can see, good plots or bad plots,
+[00:25:14.940 - 00:25:18.940] they are unique, of course,
+[00:25:19.940 - 00:25:21.940] but not that unique.
+[00:25:21.940 - 00:25:24.940] Because if the plot fails to answer the question,
+[00:25:24.940 - 00:25:27.940] it is not the best moment, right?
+[00:25:27.940 - 00:25:29.940] When you are asked,
+[00:25:29.940 - 00:25:37.920] you need to read the question carefully.
+[00:25:37.920 - 00:25:40.920] You need to read the question carefully.
+[00:25:40.920 - 00:25:44.920] If you are asked to do something,
+[00:25:44.920 - 00:25:48.920] you solve the task as you are.
+[00:25:48.920 - 00:25:52.920] If you solve the task as you are asked,
+[00:25:52.920 - 00:25:55.920] if you are asked to not do something,
+[00:25:55.920 - 00:25:58.920] don't solve the task in the way that is mentioned.
+[00:25:58.920 - 00:26:01.920] Find some other way, okay?
+[00:26:01.920 - 00:26:08.920] Even a side that you need to use
+[00:26:08.920 - 00:26:12.920] simulations to solve a particular question.
+[00:26:12.920 - 00:26:14.920] What do you think is going to happen
+[00:26:14.920 - 00:26:19.920] if you use a statistical test instead?
+[00:26:19.920 - 00:26:24.920] Yeah, if you are explicitly asked to use simulations.
+[00:26:24.920 - 00:26:36.340] You can get a deep value that is more accurate,
+[00:26:36.340 - 00:26:38.340] but you are explicitly,
+[00:26:38.340 - 00:26:42.340] imagine that you are explicitly asked to use simulations
+[00:26:42.340 - 00:26:45.340] and you use a statistical test instead.
+[00:26:45.340 - 00:26:48.340] Do you solve this question in this way?
+[00:26:48.340 - 00:26:49.340] No.
+[00:26:49.340 - 00:26:50.340] No.
+[00:26:50.340 - 00:26:53.340] You don't answer the question.
+[00:26:53.340 - 00:26:57.340] So that's why your score may be reduced.
+[00:26:57.340 - 00:26:59.340] If you are asked,
+[00:26:59.340 - 00:27:02.340] it doesn't mean that your solution is wrong.
+[00:27:02.340 - 00:27:06.340] It is not what we want you to do.
+[00:27:06.340 - 00:27:09.340] So please give your ask to do something,
+[00:27:09.340 - 00:27:11.340] do something, do it, okay?
+[00:27:11.340 - 00:27:14.340] If you are asked to not use a particular method,
+[00:27:14.340 - 00:27:16.340] don't use this method.
+[00:27:16.340 - 00:27:17.340] Try something else.
+[00:27:17.340 - 00:27:19.340] Maybe you are asked,
+[00:27:19.340 - 00:27:22.340] so maybe we expect you to use something
+[00:27:22.340 - 00:27:24.340] and to do something else.
+[00:27:24.340 - 00:27:28.340] Maybe we want to test some other skills of yours, okay?
+[00:27:28.340 - 00:27:33.200] If you are asked something like this
+[00:27:33.200 - 00:27:39.200] and possible ways in which the study could be improved,
+[00:27:39.200 - 00:27:42.200] what do you need to do in this case?
+[00:27:42.200 - 00:27:49.000] Right and possible ways?
+[00:27:49.000 - 00:27:52.000] How is it possible to improve the study?
+[00:27:52.000 - 00:27:59.310] Write at least that many possible ways.
+[00:27:59.310 - 00:28:01.310] But in any case,
+[00:28:01.310 - 00:28:05.310] don't try to write something that doesn't increase the sample size
+[00:28:05.310 - 00:28:10.310] because in this case you will be asked to explain
+[00:28:10.310 - 00:28:12.310] why you want to increase the sample size.
+[00:28:12.310 - 00:28:17.310] So you will need to provide proper power analysis, etc.
+[00:28:17.310 - 00:28:21.310] And how much you want to increase the sample size.
+[00:28:21.310 - 00:28:23.310] Try to be slightly free.
+[00:28:23.310 - 00:28:25.310] This is for more computing.
+[00:28:25.310 - 00:28:27.310] If you are asked,
+[00:28:27.310 - 00:28:30.310] choose the appropriate season to test and explain
+[00:28:30.310 - 00:28:32.310] the choice, blah, blah, blah, blah,
+[00:28:32.310 - 00:28:34.310] check the sum, just for the test.
+[00:28:34.310 - 00:28:37.310] What are you going to write in this case?
+[00:28:37.310 - 00:28:40.980] In the answer.
+[00:28:40.980 - 00:28:57.730] Let's imagine that you get,
+[00:28:57.730 - 00:29:00.730] in the question, something is faster doing this.
+[00:29:00.730 - 00:29:03.730] Choose the appropriate season to test
+[00:29:03.730 - 00:29:05.730] and explain the choice,
+[00:29:05.730 - 00:29:08.730] what are you going to do in this case?
+[00:29:08.730 - 00:29:22.380] Maybe that's how you say,
+[00:29:22.380 - 00:29:29.100] well, maybe if you keep it in order,
+[00:29:29.100 - 00:29:32.100] we need to hire AI.
+[00:29:32.100 - 00:29:36.820] Okay, what do you think?
+[00:29:36.820 - 00:29:40.820] What are you going to do if you get a passage like this?
+[00:29:40.820 - 00:29:43.820] Choose the appropriate season to test,
+[00:29:43.820 - 00:29:46.820] formulate, what is this, blah, blah, blah,
+[00:29:46.820 - 00:29:49.820] what are you going to do except for throwing it to AI?
+[00:29:52.940 - 00:29:55.940] What do you think we want you to do in this case,
+[00:29:55.940 - 00:29:59.940] or AI, or what do we want AI to do in this case?
+[00:29:59.940 - 00:30:16.100] We want you to explain why you chose to write,
+[00:30:16.100 - 00:30:18.100] we want you to write which test you choose,
+[00:30:18.100 - 00:30:20.100] why you think this test is appropriate,
+[00:30:20.100 - 00:30:23.100] formulate, let me formulate this,
+[00:30:23.100 - 00:30:25.100] what is this, explicitly,
+[00:30:25.100 - 00:30:28.100] and you check the assumptions for this test.
+[00:30:28.100 - 00:30:32.100] Very explicitly, but not too long.
+[00:30:33.100 - 00:30:37.100] So, again, to read how people say,
+[00:30:37.100 - 00:30:39.100] read this manual, right?
+[00:30:39.100 - 00:30:42.100] So, read this worksheet, okay?
+[00:30:42.100 - 00:30:46.630] Here.
+[00:30:46.630 - 00:30:50.940] Any questions?
+[00:30:50.940 - 00:30:52.940] Questions, suggestions?
+[00:30:52.940 - 00:30:54.940] Do you have any questions?
+[00:30:54.940 - 00:31:04.190] Yes?
+[00:31:04.190 - 00:31:09.730] Yes, please.
+[00:31:09.730 - 00:31:11.730] But even just explicitly,
+[00:31:11.730 - 00:31:15.730] you need to do something in a certain way.
+[00:31:15.730 - 00:31:17.730] If you do it, as I told you, to your classmate,
+[00:31:17.730 - 00:31:19.730] if you do it in some other way,
+[00:31:19.730 - 00:31:21.730] you will be marked less,
+[00:31:21.730 - 00:31:24.730] because you have been explicitly asked to do something
+[00:31:24.730 - 00:31:25.730] in a certain way,
+[00:31:25.730 - 00:31:27.730] or to not use a particular method
+[00:31:27.730 - 00:31:29.730] and use something else instead.
+[00:31:29.730 - 00:31:32.730] So, if you do it in the other way around,
+[00:31:32.730 - 00:31:33.730] if you do something,
+[00:31:33.730 - 00:31:35.730] if you don't do what we asked you,
+[00:31:35.730 - 00:31:39.730] or if you do something that you didn't ask me to do,
+[00:31:39.730 - 00:31:42.730] then you will be marked less,
+[00:31:42.730 - 00:31:47.730] because there is a clear request.
+[00:31:47.730 - 00:31:50.730] Do this analysis in this way,
+[00:31:50.730 - 00:31:53.730] or don't use a particular method.
+[00:31:53.730 - 00:31:59.550] So, please, read the worksheet here.
+[00:31:59.550 - 00:32:15.100] Better to, better to, better to.
+[00:32:15.100 - 00:32:17.100] Safer.
+[00:32:17.100 - 00:32:18.100] After all, right now,
+[00:32:18.100 - 00:32:22.100] read and write is one that has problems anyway.
+[00:32:22.100 - 00:32:24.860] All right.
+[00:32:24.860 - 00:32:27.860] RMD to RMD file.
+[00:32:27.860 - 00:32:32.860] Please, write your role number only.
+[00:32:32.860 - 00:32:37.940] Please, make sure that your file looks like
+[00:32:37.940 - 00:32:39.940] your role number.
+[00:32:39.940 - 00:32:43.940] It must be your role number.
+[00:32:43.940 - 00:32:45.940] Okay?
+[00:32:45.940 - 00:32:49.940] In the title of your file,
+[00:32:49.940 - 00:32:51.940] you need to change.
+[00:32:51.940 - 00:32:55.940] You need to write your role number
+[00:32:55.940 - 00:32:56.940] and finish with RMD.
+[00:32:56.940 - 00:32:57.940] That's it.
+[00:32:57.940 - 00:32:58.940] That's it.
+[00:32:58.940 - 00:32:59.940] Nothing else.
+[00:32:59.940 - 00:33:12.140] Whatever.
+[00:33:12.140 - 00:33:13.140] Title, whatever.
+[00:33:13.140 - 00:33:15.140] You can change this,
+[00:33:15.140 - 00:33:17.140] but what do you write here?
+[00:33:17.140 - 00:33:22.760] What should you write in this slide?
+[00:33:22.760 - 00:33:32.010] What do you write in the author field of the header?
+[00:33:32.010 - 00:33:35.950] Exactly.
+[00:33:35.950 - 00:33:36.950] Role number.
+[00:33:36.950 - 00:33:37.950] Four digits.
+[00:33:37.950 - 00:33:38.950] Four digits.
+[00:33:38.950 - 00:33:40.950] Your role number.
+[00:33:40.950 - 00:33:44.950] You replace this label with your role number.
+[00:33:44.950 - 00:33:45.950] Four digits.
+[00:33:45.950 - 00:33:46.950] That's it.
+[00:33:46.950 - 00:33:48.950] No ways to write.
+[00:33:48.950 - 00:33:50.950] No need to write your name.
+[00:33:50.950 - 00:33:53.950] Title, you can change.
+[00:33:53.950 - 00:33:54.950] Yes.
+[00:33:54.950 - 00:33:57.950] Actually, for the last year's presentation.
+[00:33:57.950 - 00:34:01.950] Title, you can change in any multiple ways.
+[00:34:01.950 - 00:34:05.950] But your document, your response,
+[00:34:05.950 - 00:34:09.950] your answers must be labeled with your role number
+[00:34:09.950 - 00:34:11.950] and also write with your role number
+[00:34:11.950 - 00:34:14.950] in the file, in the title file.
+[00:34:15.950 - 00:34:16.950] Okay.
+[00:34:16.950 - 00:34:20.190] Good.
+[00:34:23.190 - 00:34:26.190] Again, don't mention your name or student's ID
+[00:34:26.190 - 00:34:28.190] anywhere in your document.
+[00:34:28.190 - 00:34:32.590] Also, whenever you get your document,
+[00:34:32.590 - 00:34:35.590] whenever you unpack your document,
+[00:34:35.590 - 00:34:38.590] what do you do with this RMD file?
+[00:34:38.590 - 00:34:44.570] You save it on the hard drive.
+[00:34:44.570 - 00:34:46.570] You make a local copy.
+[00:34:46.570 - 00:34:47.570] You open.
+[00:34:47.570 - 00:34:50.570] You unzip your archive.
+[00:34:50.570 - 00:34:53.570] You unpack it and create a local copy.
+[00:34:53.570 - 00:34:57.570] And then, again, you convert it to different fields.
+[00:34:57.570 - 00:35:01.570] Again, there were situations when students
+[00:35:01.570 - 00:35:07.740] were going to a studio crash or something.
+[00:35:07.740 - 00:35:08.740] I don't know.
+[00:35:08.740 - 00:35:12.740] I wasn't like checking out all of them all the time.
+[00:35:12.740 - 00:35:14.740] All of that.
+[00:35:14.740 - 00:35:15.740] So, yeah.
+[00:35:15.740 - 00:35:40.810] It's not a notation.
+[00:35:40.810 - 00:35:46.060] Maybe after this lecture, we will try it out.
+[00:35:46.060 - 00:35:47.060] Okay.
+[00:35:47.060 - 00:35:50.060] This is a very solid example.
+[00:35:50.060 - 00:35:54.060] Take the 3D maneuvers of pretty much a 3D.
+[00:35:54.060 - 00:35:56.060] It can be dirty in any possible way,
+[00:35:56.060 - 00:35:59.060] but during these four challenges,
+[00:35:59.060 - 00:36:02.060] like the problems that people in this world
+[00:36:02.060 - 00:36:05.060] are going to encounter are very impossible.
+[00:36:05.060 - 00:36:08.060] Duplications, some of your values.
+[00:36:08.060 - 00:36:13.060] So, that's why please understand
+[00:36:13.060 - 00:36:23.060] in possible ways how your data can be bad.
+[00:36:23.060 - 00:36:25.060] What can be wrong with the data?
+[00:36:25.060 - 00:36:27.060] There are just only...
+[00:36:27.060 - 00:36:29.060] We don't try to solve all the problems
+[00:36:29.060 - 00:36:32.060] of 3D, but it's not a solution.
+[00:36:32.060 - 00:36:35.060] So, this is the problem for you.
+[00:36:35.060 - 00:36:39.060] So, that's why there are pretty much standard maneuvers
+[00:36:39.060 - 00:36:47.440] that you may need to...
+[00:36:47.440 - 00:36:50.440] If you somehow get such passages checked
+[00:36:50.440 - 00:36:51.440] with data carefully,
+[00:36:51.440 - 00:36:56.440] that's very likely to be something that won't build the data.
+[00:36:56.440 - 00:36:57.440] Okay?
+[00:36:57.440 - 00:37:02.160] Standard pairs are shown here.
+[00:37:02.160 - 00:37:05.160] That one means pretty much enough.
+[00:37:05.160 - 00:37:06.160] Okay?
+[00:37:06.160 - 00:37:12.970] We don't decide that you...
+[00:37:12.970 - 00:37:14.970] Sometimes data can be really good,
+[00:37:14.970 - 00:37:18.970] but we don't decide that you are going to solve
+[00:37:18.970 - 00:37:21.970] all the problems that you are going to solve.
+[00:37:21.970 - 00:37:25.970] So, this is the data that you are going to solve.
+[00:37:25.970 - 00:37:32.100] In any case, there is no evidence today
+[00:37:32.100 - 00:37:41.780] that naked data is suitable for your analysis.
+[00:37:41.780 - 00:37:47.780] Generally, we expect you to use clean data by the data,
+[00:37:47.780 - 00:37:50.780] but if you keep your analysis,
+[00:37:50.780 - 00:37:57.340] if you still decide that data is more likely to be good,
+[00:37:57.340 - 00:37:58.340] any other problems,
+[00:37:58.340 - 00:38:01.340] these are the things you are able to solve...
+[00:38:01.340 - 00:38:04.060] Okay?
+[00:38:04.060 - 00:38:08.710] Contiguous data.
+[00:38:08.710 - 00:38:10.710] How we describe this?
+[00:38:10.710 - 00:38:12.710] We should work with it.
+[00:38:12.710 - 00:38:16.710] If the independent variable is categorical,
+[00:38:16.710 - 00:38:19.710] then we could use box plots or mister plots,
+[00:38:19.710 - 00:38:21.710] stream charts.
+[00:38:21.710 - 00:38:24.710] If the independent variable is categorical,
+[00:38:24.710 - 00:38:26.710] but the data are fair,
+[00:38:26.710 - 00:38:30.710] we would want to use something that highlights the fact
+[00:38:30.710 - 00:38:31.710] that the data are fair,
+[00:38:31.710 - 00:38:35.710] that we are measuring the difference between both measures,
+[00:38:35.710 - 00:38:37.710] both conditions that we measure.
+[00:38:37.710 - 00:38:41.710] So, this is the histogram of the differences,
+[00:38:41.710 - 00:38:43.710] or we want the primary points,
+[00:38:43.710 - 00:38:48.710] and we need them with the blue lines.
+[00:38:48.710 - 00:38:51.710] So, we can show the direction of the data.
+[00:38:51.710 - 00:39:00.500] If all of the data are continuous,
+[00:39:00.500 - 00:39:04.500] then we should use scattered points
+[00:39:04.500 - 00:39:10.820] for data art.
+[00:39:10.820 - 00:39:12.820] If it's categorical,
+[00:39:12.820 - 00:39:19.090] then we don't have any other variable.
+[00:39:19.090 - 00:39:22.090] If we keep, we use only categorical data
+[00:39:22.090 - 00:39:24.090] for some method of time,
+[00:39:24.090 - 00:39:26.090] then we use five charts, four charts,
+[00:39:26.090 - 00:39:28.090] and five charts, four charts, and five tables.
+[00:39:28.090 - 00:39:33.330] Any questions about which one we use
+[00:39:33.330 - 00:39:35.330] to describe the data?
+[00:39:35.330 - 00:39:41.550] Any questions?
+[00:39:41.550 - 00:39:44.090] Okay.
+[00:39:44.090 - 00:39:46.090] Any questions about how to visualize
+[00:39:46.090 - 00:39:49.090] different kinds of data?
+[00:39:49.090 - 00:39:52.090] These are pretty much standard choices,
+[00:39:52.090 - 00:39:58.980] so nothing too sophisticated.
+[00:39:58.980 - 00:40:05.600] The levels you need to make beautiful,
+[00:40:05.600 - 00:40:08.600] you need to change the title of the plots,
+[00:40:08.600 - 00:40:11.600] it will be good, make them more readable.
+[00:40:11.600 - 00:40:13.600] The more beautiful you make,
+[00:40:13.600 - 00:40:15.600] the better score you are going to get.
+[00:40:15.600 - 00:40:28.230] It should be, well, I definitely,
+[00:40:28.230 - 00:40:32.670] if we go back here, we can see that here,
+[00:40:33.670 - 00:40:35.670] the plots, the format is good.
+[00:40:35.670 - 00:40:37.670] Well, this one is a good label.
+[00:40:37.670 - 00:40:40.670] I would say I like this sort of labels.
+[00:40:40.670 - 00:40:42.670] I don't like this sort of labels
+[00:40:42.670 - 00:40:48.670] because, well, this excess label is not good, right?
+[00:40:48.670 - 00:40:53.670] I like, here labels, I don't really like,
+[00:40:53.670 - 00:40:57.670] but the plots themselves are supposed to be used
+[00:40:57.670 - 00:41:00.670] at the A4 page.
+[00:41:00.670 - 00:41:03.670] So this actually excess labels are slightly,
+[00:41:03.670 - 00:41:07.240] slightly too small.
+[00:41:07.240 - 00:41:13.880] Yeah, that's a disadvantage.
+[00:41:13.880 - 00:41:18.120] Any other questions?
+[00:41:18.120 - 00:41:19.120] How to deal with data?
+[00:41:19.120 - 00:41:22.120] There are plenty of recommendations
+[00:41:22.120 - 00:41:24.120] for which to use statistical tests
+[00:41:24.120 - 00:41:27.120] to use in order to analyze different kinds of data.
+[00:41:27.120 - 00:41:32.120] So, likewise, you can read it by yourself.
+[00:41:32.120 - 00:41:35.120] Here I showed just one, just one,
+[00:41:35.120 - 00:41:38.120] just a small chart that will allow you
+[00:41:38.120 - 00:41:41.120] to choose the progress that is the process
+[00:41:41.120 - 00:41:48.120] if you are asking to use the test.
+[00:41:48.120 - 00:41:52.120] Here today, continuous, let me use.
+[00:41:52.120 - 00:41:56.370] In the test, actually, this semester,
+[00:41:56.370 - 00:42:01.370] we were more focused on continuous data
+[00:42:01.370 - 00:42:04.370] based on the independent and categorical data
+[00:42:04.370 - 00:42:07.370] and categorical grouping variables.
+[00:42:07.370 - 00:42:10.370] In most cases, T-test or 1-T-test,
+[00:42:10.370 - 00:42:12.370] they should be applied.
+[00:42:12.370 - 00:42:16.370] Or maybe, in some cases, you may need to use some basis
+[00:42:16.370 - 00:42:21.670] to learn a few things that you can use
+[00:42:21.670 - 00:42:23.670] to analyze your data.
+[00:42:23.670 - 00:42:25.670] What is the reason for this?
+[00:42:25.670 - 00:42:27.670] A simulation, continuous simulation.
+[00:42:27.670 - 00:42:34.500] A single record is a single view
+[00:42:34.500 - 00:42:35.500] to write them explicitly.
+[00:42:35.500 - 00:42:37.500] If you write a statistical test,
+[00:42:37.500 - 00:42:40.500] then very likely you will value
+[00:42:40.500 - 00:42:43.500] from writing your statistical record
+[00:42:43.500 - 00:42:44.500] which is very exclusive.
+[00:42:44.500 - 00:42:47.500] Why is it so important for us?
+[00:42:47.500 - 00:42:49.500] Well, let me say that you are going to use it
+[00:42:49.500 - 00:42:52.500] too often during your work, your actual analysis,
+[00:42:52.500 - 00:42:54.500] but it is good to demonstrate
+[00:42:54.500 - 00:42:58.500] that you understand what your action is doing, right?
+[00:42:58.500 - 00:43:02.500] And in some cases, some tasks, they may ask you
+[00:43:02.500 - 00:43:05.500] to use exactly one-sided test.
+[00:43:05.500 - 00:43:07.500] If you use a two-sided test,
+[00:43:07.500 - 00:43:09.500] will you get the highest score?
+[00:43:09.500 - 00:43:24.130] If you are asked to run a one-sided test,
+[00:43:24.130 - 00:43:28.130] then if you do a two-sided test,
+[00:43:28.130 - 00:43:30.130] what do you think your score is going to be?
+[00:43:30.130 - 00:43:35.070] Don't say that it will be low,
+[00:43:35.070 - 00:43:37.070] but it will definitely be low,
+[00:43:37.070 - 00:43:44.070] because we are mixed with one-sided test.
+[00:43:44.070 - 00:43:49.180] In this case, you must use a one-sided test.
+[00:43:49.180 - 00:43:52.180] And that's why we want you to behave,
+[00:43:52.180 - 00:43:56.180] and in this case, you will need to explicitly formulate
+[00:43:56.180 - 00:44:00.180] the correct statistical performance.
+[00:44:00.180 - 00:44:03.180] It is not difficult, so that's why this,
+[00:44:03.180 - 00:44:06.180] but still practice formulating statistical performance.
+[00:44:06.180 - 00:44:18.720] If there is no particular requirement,
+[00:44:18.720 - 00:44:23.720] then very likely the two-sided test is an appropriate choice.
+[00:44:23.720 - 00:44:33.100] Discuss your results.
+[00:44:33.100 - 00:44:38.100] Please don't write things.
+[00:44:38.100 - 00:44:44.550] Don't present only a p-value.
+[00:44:44.550 - 00:44:47.550] Not only a p-value, but also,
+[00:44:47.550 - 00:44:50.550] keep in mind the estimates,
+[00:44:50.550 - 00:44:53.550] some of these things,
+[00:44:53.550 - 00:44:56.550] and the order of the units.
+[00:44:56.550 - 00:45:02.950] So in many cases, you may be like,
+[00:45:02.950 - 00:45:06.950] in many cases, there is much more,
+[00:45:06.950 - 00:45:09.950] it is much better that you just write here,
+[00:45:09.950 - 00:45:11.950] that you can put a difference,
+[00:45:11.950 - 00:45:17.340] that you write, not completely,
+[00:45:17.340 - 00:45:20.340] but how much the difference, in some ways,
+[00:45:20.340 - 00:45:22.340] that if we're talking about p-values,
+[00:45:22.340 - 00:45:25.340] you can present the magnitude of difference,
+[00:45:25.340 - 00:45:31.340] or maybe a focused p-value, present the p-value.
+[00:45:31.340 - 00:45:35.340] Also, it will be very good to explain what this is.
+[00:45:35.340 - 00:45:43.900] Then for the discussion of results,
+[00:45:43.900 - 00:45:49.900] you need to recall that you are not only data analysts,
+[00:45:49.900 - 00:45:56.900] you are also biologists.
+[00:45:56.900 - 00:45:59.900] Are you?
+[00:45:59.900 - 00:46:01.900] Are you a biologist?
+[00:46:01.900 - 00:46:02.900] How about you?
+[00:46:02.900 - 00:46:04.900] Are you a biologist?
+[00:46:04.900 - 00:46:09.600] Are you a biologist in the future?
+[00:46:09.600 - 00:46:11.600] But you are in the biomedical side,
+[00:46:11.600 - 00:46:13.600] biomedical informatics, right?
+[00:46:13.600 - 00:46:16.600] So that's why you're also a biologist.
+[00:46:16.600 - 00:46:22.600] You need to write something about what your data,
+[00:46:22.600 - 00:46:30.650] what your results mean from the biological point of view,
+[00:46:30.650 - 00:46:35.940] one important thing.
+[00:46:35.940 - 00:46:44.900] If you think that the power of the study is not good enough,
+[00:46:44.900 - 00:46:47.900] then it is possible to say that,
+[00:46:47.900 - 00:46:51.900] yeah, our study requires a higher sample size.
+[00:46:51.900 - 00:46:52.900] But there is a problem.
+[00:46:52.900 - 00:46:53.900] There is a problem.
+[00:46:53.900 - 00:46:54.900] Okay, there is a problem.
+[00:46:54.900 - 00:46:59.900] If you do this, you need to explain why the thing is so good.
+[00:46:59.900 - 00:47:01.900] If you explain why the thing is so good.
+[00:47:01.900 - 00:47:06.900] And for full power analysis, you need to explicitly write
+[00:47:06.900 - 00:47:11.900] the power, what the power of your study is,
+[00:47:11.900 - 00:47:16.900] and how many, where it is, you need to do that.
+[00:47:16.900 - 00:47:21.900] So if you write something about the sample size,
+[00:47:21.900 - 00:47:26.900] you will need to give a more profound explanation.
+[00:47:26.900 - 00:47:37.720] Again, give the task, give the task size,
+[00:47:37.720 - 00:47:40.720] calculate the desired sample size,
+[00:47:40.720 - 00:47:44.720] then you never need to do that power analysis.
+[00:47:44.720 - 00:47:46.720] Absolutely yes.
+[00:47:46.720 - 00:47:48.720] Give the study value,
+[00:47:48.720 - 00:47:53.720] then give the task a thousand values to the power analysis.
+[00:47:53.720 - 00:47:58.720] Maybe, maybe, up to you.
+[00:47:58.720 - 00:48:25.900] You will wait and say again, up to you.
+[00:48:25.900 - 00:48:31.900] But one thing that I want to stress,
+[00:48:31.900 - 00:48:33.900] don't write memoirs.
+[00:48:33.900 - 00:48:35.900] Okay, don't write memoirs.
+[00:48:35.900 - 00:48:37.900] I don't want to read, you know,
+[00:48:37.900 - 00:48:42.900] I don't want to read the Travel to the West novel.
+[00:48:42.900 - 00:48:45.900] It is a coding challenge, it is an assignment,
+[00:48:45.900 - 00:48:47.900] just a simple assignment.
+[00:48:47.900 - 00:48:52.900] I don't want to read the whole books of Travel to the West.
+[00:48:52.900 - 00:49:02.480] Okay, be precise, be short enough.
+[00:49:02.480 - 00:49:04.480] No one wants to read.
+[00:49:04.480 - 00:49:07.480] I know that if you throw your task to AI,
+[00:49:07.480 - 00:49:10.480] it will give you that huge right.
+[00:49:10.480 - 00:49:13.480] I don't want to read all of them.
+[00:49:13.480 - 00:49:16.480] Please, be reasonably short.
+[00:49:16.480 - 00:49:19.480] And in this case, power analysis can be useful.
+[00:49:19.480 - 00:49:22.480] But if you just have clear data,
+[00:49:22.480 - 00:49:24.480] I can do this, I can do that.
+[00:49:24.480 - 00:49:25.480] No.
+[00:49:25.480 - 00:49:28.480] We want your story, we want your discussion,
+[00:49:28.480 - 00:49:30.480] because it is easy.
+[00:49:30.480 - 00:49:34.580] See?
+[00:49:34.580 - 00:49:35.580] Any questions?
+[00:49:35.580 - 00:49:47.540] Don't prepare for this challenge.
+[00:49:47.540 - 00:49:50.540] While it's up for you, set up your AI accounts
+[00:49:50.540 - 00:49:51.540] and everything else.
+[00:49:51.540 - 00:49:55.540] Never do not forget writing cheat sheets,
+[00:49:55.540 - 00:50:05.540] review materials, and write down some useful
+[00:50:05.540 - 00:50:06.540] coding manuals.
+[00:50:06.540 - 00:50:16.850] This part is reasonably simple, reasonably simple.
+[00:50:16.850 - 00:50:20.850] One more thing that we need to learn important,
+[00:50:20.850 - 00:50:28.800] an example is to learn how to meet armor downpile.
+[00:50:28.800 - 00:50:32.800] You will not meet by your strength.
+[00:50:32.800 - 00:50:33.800] That's also good.
+[00:50:33.800 - 00:50:36.800] But in the context of this coding challenge,
+[00:50:36.800 - 00:50:39.800] you need to know how to meet armor downpile
+[00:50:39.800 - 00:50:43.800] and create and be a pilot of you.
+[00:50:43.800 - 00:50:50.110] So you need to understand how armor down
+[00:50:50.110 - 00:50:54.110] can be converted to something.
+[00:50:54.110 - 00:50:57.110] So please practice it.
+[00:50:57.110 - 00:51:06.580] Be aware about the possible limitations of armor downpile
+[00:51:06.580 - 00:51:08.580] and more important to the latex.
+[00:51:08.580 - 00:51:13.380] Be aware about possible limitations.
+[00:51:13.380 - 00:51:17.380] You are not going to encounter problems with...
+[00:51:17.380 - 00:51:20.380] I don't think...
+[00:51:20.380 - 00:51:23.380] If I recall correctly, the computers are set
+[00:51:23.380 - 00:51:28.380] like art on the computers, it is set to English language.
+[00:51:28.380 - 00:51:31.380] So you are not supposed to encounter Chinese characters
+[00:51:31.380 - 00:51:32.380] anytime.
+[00:51:32.380 - 00:51:35.380] But remember that latex, normally,
+[00:51:35.380 - 00:51:40.380] it doesn't really like other lenses.
+[00:51:40.380 - 00:51:44.380] It doesn't really like anything except for late
+[00:51:44.380 - 00:51:45.380] or nasty characters.
+[00:51:45.380 - 00:51:48.380] That's a more precise explanation.
+[00:51:48.380 - 00:51:52.380] It doesn't like asking anything except for nasty characters.
+[00:51:53.380 - 00:51:56.380] If you encounter more nasty characters somewhere,
+[00:51:56.380 - 00:51:58.380] then you will be assessed.
+[00:51:58.380 - 00:52:04.380] Give me gem latex and give me gem latex.
+[00:52:04.380 - 00:52:06.380] And you will need to see that.
+[00:52:06.380 - 00:52:10.380] You need to find a way to overcome this problem like we need.
+[00:52:10.380 - 00:52:12.380] You can not ask the character
+[00:52:12.380 - 00:52:15.380] or you will need to change the outfit
+[00:52:15.380 - 00:52:18.380] for who you get the picture to.
+[00:52:19.380 - 00:52:22.380] That people subsequently convert to India.
+[00:52:22.380 - 00:52:25.380] However, I must say that, obviously,
+[00:52:25.380 - 00:52:28.380] I really like latex generating in India.
+[00:52:28.380 - 00:52:31.380] So Microsoft is more...
+[00:52:31.380 - 00:52:37.380] I don't mark it lower, but I don't really like it.
+[00:52:37.380 - 00:52:39.380] I like it much less.
+[00:52:39.380 - 00:52:47.660] I think it's going to be some unconscious bias.
+[00:52:47.660 - 00:52:55.870] I think you can...
+[00:52:55.870 - 00:53:00.870] In general, speaking, you're not supposed to get one production
+[00:53:00.870 - 00:53:02.870] because you need to be in Microsoft.
+[00:53:02.870 - 00:53:07.870] So you need to be from the top east side,
+[00:53:07.870 - 00:53:08.870] right?
+[00:53:08.870 - 00:53:09.870] Right?
+[00:53:09.870 - 00:53:16.760] I can do it.
+[00:53:16.760 - 00:53:17.760] Way number one.
+[00:53:17.760 - 00:53:20.760] I mark down PDA compilators.
+[00:53:20.760 - 00:53:21.760] Way number two.
+[00:53:21.760 - 00:53:24.760] I mark down to Microsoft Office.
+[00:53:24.760 - 00:53:28.540] And that's me.
+[00:53:28.540 - 00:53:29.540] Okay?
+[00:53:29.540 - 00:53:30.540] Alma?
+[00:53:30.540 - 00:53:34.500] Yeah, Microsoft Office.
+[00:53:34.500 - 00:53:38.980] But again,
+[00:53:39.980 - 00:53:40.980] latex...
+[00:53:40.980 - 00:53:42.980] My preference is latex generated PDF
+[00:53:42.980 - 00:53:45.980] is only my personal opinion.
+[00:53:45.980 - 00:53:50.980] So you will mark equally well for generating
+[00:53:50.980 - 00:53:54.980] any sort of PDF like for using the Microsoft Office
+[00:53:54.980 - 00:54:00.710] or latex generated PDF in the main argument.
+[00:54:00.710 - 00:54:02.710] So we just want to be sure
+[00:54:02.710 - 00:54:05.710] that you are able to generate armor,
+[00:54:05.710 - 00:54:07.710] to use armor down the program.
+[00:54:07.710 - 00:54:09.710] This is what we want to see.
+[00:54:09.710 - 00:54:13.710] If you are able to convert armor down to anything.
+[00:54:13.710 - 00:54:14.710] Good.
+[00:54:14.710 - 00:54:15.710] So go.
+[00:54:15.710 - 00:54:20.980] They jump down.
+[00:54:20.980 - 00:54:22.980] So for you, you need to...
+[00:54:22.980 - 00:54:24.980] Meanwhile, you need to learn how it works.
+[00:54:24.980 - 00:54:26.980] So here is a tool.
+[00:54:26.980 - 00:54:31.980] Here is a tool in charge of how armor down this...
+[00:54:31.980 - 00:54:33.980] How armor down...
+[00:54:33.980 - 00:54:36.980] See, we have found ourselves converted to mark down
+[00:54:36.980 - 00:54:38.980] through mark, so you execute the goal.
+[00:54:38.980 - 00:54:41.980] Then you convert this mark down file
+[00:54:41.980 - 00:54:43.980] just to something else.
+[00:54:43.980 - 00:54:47.980] You need some other tool that you do under...
+[00:54:50.980 - 00:54:53.980] And then you can use it here.
+[00:54:53.980 - 00:54:56.980] So possible problems can be here.
+[00:54:56.980 - 00:54:58.980] I need to use latex generated PDF
+[00:54:58.980 - 00:55:02.980] like Roman rule here and here.
+[00:55:02.980 - 00:55:08.120] We just like the problem with the code that you wrote
+[00:55:08.120 - 00:55:11.120] or with the latex itself.
+[00:55:11.120 - 00:55:15.120] So you need to be able to write something that is useful.
+[00:55:15.120 - 00:55:16.120] Latex.
+[00:55:16.120 - 00:55:18.120] So latex is...
+[00:55:18.120 - 00:55:21.120] You need to know how it works.
+[00:55:21.120 - 00:55:25.120] So the safest option is you don't use long-asking arrows.
+[00:55:25.120 - 00:55:26.120] Okay?
+[00:55:26.120 - 00:55:27.120] Okay.
+[00:55:27.120 - 00:55:31.120] If you use Microsoft Office more,
+[00:55:31.120 - 00:55:38.120] then usually you just need to be able to write function of code.
+[00:55:38.120 - 00:55:43.120] But just remember that next year there will be a course about latex.
+[00:55:43.120 - 00:55:46.980] Okay.
+[00:55:46.980 - 00:55:47.980] Dividing...
+[00:55:47.980 - 00:55:49.980] You need to know how to divide.
+[00:55:49.980 - 00:55:55.980] Normally, you can accept or throw in the error response to AI.
+[00:55:55.980 - 00:55:59.980] You can post or try something else yourself.
+[00:55:59.980 - 00:56:03.980] For example, you can check whether the mark down file was generated,
+[00:56:03.980 - 00:56:06.980] so whether your code was executed.
+[00:56:06.980 - 00:56:12.980] And maybe there are some problems with the text file.
+[00:56:12.980 - 00:56:14.980] So latex was the problem.
+[00:56:14.980 - 00:56:17.980] Let's see how it works.
+[00:56:17.980 - 00:56:20.980] I didn't get this slide.
+[00:56:20.980 - 00:56:22.980] It's going to be fine.
+[00:56:22.980 - 00:56:26.980] So check the intermediate steps.
+[00:56:26.980 - 00:56:36.510] Check the error messages you get.
+[00:56:37.510 - 00:56:44.510] In any case, if you fail to divide your code,
+[00:56:44.510 - 00:56:47.510] and you don't see any hopeless problems,
+[00:56:47.510 - 00:56:53.510] you can let me know about the problem, that there is a certain problem.
+[00:56:53.510 - 00:57:02.510] I must not mention that very unlikely that I will accept possible issues.
+[00:57:02.510 - 00:57:07.510] In my experience, in most cases, problems were not with the software or hardware,
+[00:57:07.510 - 00:57:11.510] but problems were with the user.
+[00:57:11.510 - 00:57:16.510] However, last year I still recall there were situations
+[00:57:16.510 - 00:57:23.510] where I needed to be involved and try to solve the problem.
+[00:57:23.510 - 00:57:28.510] So if you encounter problems and you think you can't solve, you can call me.
+[00:57:28.510 - 00:57:32.510] Maybe I will be able to help you.
+[00:57:32.510 - 00:57:34.510] In some situations, I will actually eat them.
+[00:57:34.510 - 00:57:41.510] It will help you directly if I see that the problem is actually based on the convenience.
+[00:57:41.510 - 00:57:47.510] Or I will just take a record so you will be able to apply for acceptable circumstances.
+[00:57:47.510 - 00:57:52.510] In the worst case, submit whatever you have.
+[00:57:52.510 - 00:57:58.510] If you have an armored down file or an art script, it is fine.
+[00:57:58.510 - 00:58:02.510] You will get penalized that this penalty is not severe.
+[00:58:02.510 - 00:58:09.180] Maybe five or something points, up to five points or something.
+[00:58:09.180 - 00:58:15.180] Out of one hand, it's really like, what you need to do, your code must be really usable.
+[00:58:15.180 - 00:58:19.180] That's the only thing that's natural.
+[00:58:19.180 - 00:58:25.180] If you write good code but fail to read it,
+[00:58:25.180 - 00:58:33.180] it is more acceptable than you write bad code.
+[00:58:33.180 - 00:58:46.030] Firstly, I will write the exact location where it needs to go.
+[00:58:46.030 - 00:58:57.670] I will write the exact location where it needs to go,
+[00:58:57.670 - 00:59:03.670] but it will be in the building between the anniversary of the year.
+[00:59:03.670 - 00:59:07.670] From 10 to 12, on Thursday.
+[00:59:07.670 - 00:59:11.180] I think it's happy.
+[00:59:11.180 - 00:59:13.180] Thank you for your attention people.
